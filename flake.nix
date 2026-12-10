@@ -33,6 +33,10 @@
         libxrandr
       ];
 
+      # umu-launcher's FHS env needs i686 multilib, and Proton is x86-only,
+      # so only pull it in on x86_64.
+      x86Only = pkgs: pkgs.lib.optional pkgs.stdenv.hostPlatform.isx86_64 pkgs.umu-launcher;
+
       mkPackage = pkgs:
         let
           toolchain = pkgs.rust-bin.stable.latest.minimal;
@@ -60,7 +64,7 @@
           postInstall = ''
             wrapProgram $out/bin/kettle \
               --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath (runtimeLibs pkgs)} \
-              --suffix PATH : ${lib.makeBinPath [ pkgs.depotdownloader pkgs.xdg-utils pkgs.umu-launcher ]} \
+              --suffix PATH : ${lib.makeBinPath ([ pkgs.depotdownloader pkgs.xdg-utils ] ++ x86Only pkgs)} \
               --set-default MALLOC_ARENA_MAX 2
           '';
           meta.mainProgram = "kettle";
@@ -85,8 +89,7 @@
             })
             pkgs.pkg-config
             pkgs.depotdownloader
-            pkgs.umu-launcher
-          ];
+          ] ++ x86Only pkgs;
           LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath (runtimeLibs pkgs);
         };
       });
