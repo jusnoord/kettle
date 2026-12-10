@@ -1,0 +1,18 @@
+[package]
+name = "kettle-gui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kettle"
+path = "src/main.rs"
+
+[dependencies]
+kettle-core.workspace = true
+iced.workspace = true
+tracing.workspace = true
+tokio.workspace = true
+directories.workspace = true
+reqwest.workspace = true
+tracing-subscriber.workspace = true

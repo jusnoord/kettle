@@ -1,0 +1,32 @@
+No username given. Using anonymous account with dedicated server subscription.
+Connecting to Steam3... Done!
+Logging anonymously into Steam3... Done!
+Using Steam3 suggested CellID: 79
+Got AppInfo for 1007
+Using app branch: 'public'.
+Got depot key for 1004 result: OK
+
+Processing depot 1004
+Downloading depot 1004 manifest
+Got manifest request code for depot 1004 from app 1007, manifest 7604377918839582995, result: 11704632083864739603
+Manifest 7604377918839582995 (09/15/2026 18:29:04)
+Downloading depot 1004
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/vstdlib_s64.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/steamclient64.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/steamclient.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/steamwebrtc64.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/tier0_s.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/steamwebrtc.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/vstdlib_s.dll
+Pre-allocating /games/steamapps/common/Steamworks SDK Redist/tier0_s64.dll
+ 13.21% /games/steamapps/common/Steamworks SDK Redist/steamwebrtc.dll
+ 25.22% /games/steamapps/common/Steamworks SDK Redist/tier0_s.dll
+ 26.11% /games/steamapps/common/Steamworks SDK Redist/vstdlib_s.dll
+ 26.83% /games/steamapps/common/Steamworks SDK Redist/vstdlib_s64.dll
+ 28.16% /games/steamapps/common/Steamworks SDK Redist/tier0_s64.dll
+ 31.25% /games/steamapps/common/Steamworks SDK Redist/steamwebrtc64.dll
+ 72.02% /games/steamapps/common/Steamworks SDK Redist/steamclient.dll
+100.00% /games/steamapps/common/Steamworks SDK Redist/steamclient64.dll
+Depot 1004 - Downloaded 24251776 bytes (67863136 bytes uncompressed)
+Total downloaded: 24251776 bytes (67863136 bytes uncompressed) from 1 depots
+Disconnected from Steam

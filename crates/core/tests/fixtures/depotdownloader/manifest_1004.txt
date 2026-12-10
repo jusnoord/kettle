@@ -1,0 +1,18 @@
+Content Manifest for Depot 1004 
+
+Manifest ID / date     : 7604377918839582995 / 09/15/2026 18:29:04 
+Total number of files  : 8 
+Total number of chunks : 69 
+Total bytes on disk    : 67863136 
+Total bytes compressed : 24251776 
+
+
+          Size Chunks File SHA                                 Flags Name
+      21377688     21 196a7c3dfc6018e27fe6552f62416a37bb3e9a31     0 steamclient.dll
+      26328216     26 1b7b7ba1522216e08d15db5ef95eee7018a2e0cc     0 steamclient64.dll
+       4769640      5 680c10ade7d28b2a35f048fe0d5252d421765dd1     0 steamwebrtc.dll
+      13035368     13 33eb313b38f61cefbcdd69f31af632bfd5e2a39e     0 steamwebrtc64.dll
+        355992      1 1f39ea5151bb530c67af9f00b6c5f03309ac757d     0 tier0_s.dll
+        900760      1 2c6a17c2a193e366d8f980c6fb59799f10872f6b     0 tier0_s64.dll
+        607896      1 0dd5b9b8a0f071551257e45439cee0738b2b5a8c     0 vstdlib_s.dll
+        487576      1 47508b0cc69f99769f44ff7e8f5b24110e87ce29     0 vstdlib_s64.dll

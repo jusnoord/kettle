@@ -1,0 +1,224 @@
+{
+ "response": {
+  "store_items": [
+   {
+    "item_type": 0,
+    "id": 3797790,
+    "success": 1,
+    "visible": true,
+    "name": "Abyssal Lapidary",
+    "store_url_path": "app/3797790/Abyssal_Lapidary",
+    "store_url_slug": "Abyssal_Lapidary",
+    "appid": 3797790,
+    "type": 0,
+    "categories": {
+     "supported_player_categoryids": [
+      2
+     ],
+     "feature_categoryids": [
+      22,
+      30,
+      66,
+      67,
+      68,
+      69,
+      70,
+      74,
+      79,
+      23,
+      62
+     ]
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/3797790/${FILENAME}?t=1796870947",
+     "main_capsule": "2908874f40bf55b8bf8dde1c9b92df3062b7773d/capsule_616x353.jpg",
+     "main_capsule_2x": "2908874f40bf55b8bf8dde1c9b92df3062b7773d/capsule_616x353_2x.jpg",
+     "small_capsule": "3ec43ca831cfadded8de061689747338c5055f57/capsule_231x87.jpg",
+     "small_capsule_2x": "3ec43ca831cfadded8de061689747338c5055f57/capsule_231x87_2x.jpg",
+     "header": "0317f192a4788b0e304605f2c5eae13b04deb011/header.jpg",
+     "header_2x": "0317f192a4788b0e304605f2c5eae13b04deb011/header_2x.jpg",
+     "page_background": "a2977933a46dfc75600dae7b5806fe9defa2ccc2/page_bg_v6.jpg",
+     "hero_capsule": "fb60e9e54c3f2ac3bb90e556a560cbad618945a8/hero_capsule.jpg",
+     "hero_capsule_2x": "fb60e9e54c3f2ac3bb90e556a560cbad618945a8/hero_capsule_2x.jpg",
+     "library_capsule": "10c84a75abdbfd06c6e21505db6ec0503b314a86/library_capsule.jpg",
+     "library_capsule_2x": "10c84a75abdbfd06c6e21505db6ec0503b314a86/library_capsule_2x.jpg",
+     "library_hero": "535134ebde4eaba57640a975b6032fd3b812f59b/library_hero.jpg",
+     "library_hero_2x": "535134ebde4eaba57640a975b6032fd3b812f59b/library_hero_2x.jpg",
+     "community_icon": "627d62e831984c45802bbbc7fc7bc090b103f78d",
+     "page_background_path": "app/3797790?t=1796870947",
+     "raw_page_background": "a2977933a46dfc75600dae7b5806fe9defa2ccc2/page_bg_raw.jpg",
+     "last_modified": 1796870947
+    },
+    "release": {
+     "steam_release_date": 1796870760
+    },
+    "platforms": {
+     "windows": true,
+     "vr_support": {},
+     "steam_deck_compat_category": 2,
+     "steam_os_compat_category": 2,
+     "steam_frame_compat_category": 0,
+     "steam_machine_compat_category": 2
+    },
+    "best_purchase_option": {
+     "packageid": 1335808,
+     "purchase_option_name": "Abyssal Lapidary",
+     "final_price_in_cents": "1583",
+     "original_price_in_cents": "1799",
+     "formatted_final_price": "$15.83",
+     "formatted_original_price": "$17.99",
+     "discount_pct": 12,
+     "active_discounts": [
+      {
+       "discount_amount": "216",
+       "discount_description": "#discount_desc_preset_launch",
+       "discount_end_date": 1798048853
+      }
+     ],
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": false,
+     "included_game_count": 1,
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 413150,
+    "success": 1,
+    "visible": true,
+    "name": "Stardew Valley",
+    "store_url_path": "app/413150/Stardew_Valley",
+    "store_url_slug": "Stardew_Valley",
+    "appid": 413150,
+    "type": 0,
+    "categories": {
+     "supported_player_categoryids": [
+      2,
+      1,
+      9,
+      38,
+      48,
+      39,
+      24
+     ],
+     "feature_categoryids": [
+      22,
+      29,
+      23,
+      41,
+      42,
+      44,
+      62
+     ],
+     "controller_categoryids": [
+      28
+     ]
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/413150/${FILENAME}?t=1786554168",
+     "main_capsule": "capsule_616x353.jpg",
+     "small_capsule": "capsule_231x87.jpg",
+     "header": "header.jpg",
+     "hero_capsule": "hero_capsule.jpg",
+     "library_capsule": "library_600x900.jpg",
+     "library_capsule_2x": "library_600x900_2x.jpg",
+     "library_hero": "library_hero.jpg",
+     "library_hero_2x": "library_hero_2x.jpg",
+     "community_icon": "35d1377200084a4034238c05b0c8930451e2fb40",
+     "page_background_path": "app/413150?t=1786554168",
+     "last_modified": 1786554168
+    },
+    "release": {
+     "steam_release_date": 1456509578
+    },
+    "platforms": {
+     "windows": true,
+     "mac": true,
+     "steamos_linux": true,
+     "vr_support": {},
+     "steam_deck_compat_category": 3,
+     "steam_os_compat_category": 2,
+     "steam_frame_compat_category": 3,
+     "steam_machine_compat_category": 3
+    },
+    "best_purchase_option": {
+     "packageid": 82712,
+     "purchase_option_name": "Stardew Valley",
+     "final_price_in_cents": "1499",
+     "formatted_final_price": "$14.99",
+     "user_can_purchase_as_gift": true,
+     "hide_discount_pct_for_compliance": false,
+     "included_game_count": 1,
+     "must_purchase_as_set": false,
+     "package_group": "default",
+     "price_cannot_be_displayed_as_discount": false
+    }
+   },
+   {
+    "item_type": 0,
+    "id": 570,
+    "success": 1,
+    "visible": true,
+    "name": "Dota 2",
+    "store_url_path": "app/570/Dota_2",
+    "store_url_slug": "Dota_2",
+    "appid": 570,
+    "type": 0,
+    "is_free": true,
+    "content_descriptorids": [
+     5
+    ],
+    "categories": {
+     "supported_player_categoryids": [
+      1,
+      9
+     ],
+     "feature_categoryids": [
+      29,
+      30,
+      40,
+      35,
+      66,
+      67,
+      68,
+      8,
+      63
+     ]
+    },
+    "assets": {
+     "asset_url_format": "steam/apps/570/${FILENAME}?t=1796860592",
+     "main_capsule": "capsule_616x353.jpg",
+     "small_capsule": "capsule_231x87.jpg",
+     "header": "header.jpg",
+     "header_2x": "header_2x.jpg",
+     "page_background": "page_bg_generated_v6b.jpg",
+     "hero_capsule": "hero_capsule.jpg",
+     "library_capsule": "3840dc9a0398f9e8224be14d7c320bb53e22d169/library_capsule.jpg",
+     "library_capsule_2x": "3840dc9a0398f9e8224be14d7c320bb53e22d169/library_capsule_2x.jpg",
+     "library_hero": "64c87dbd90ae6095132729779fb7122481fe817c/library_hero.jpg",
+     "library_hero_2x": "64c87dbd90ae6095132729779fb7122481fe817c/library_hero_2x.jpg",
+     "community_icon": "48eb825bb93787945065b460bdc109e395384ebf",
+     "page_background_path": "app/570?t=1796860592",
+     "raw_page_background": "page_bg_raw.jpg",
+     "last_modified": 1796860592
+    },
+    "release": {
+     "steam_release_date": 1373389200,
+     "original_release_date": 0
+    },
+    "platforms": {
+     "windows": true,
+     "mac": true,
+     "steamos_linux": true,
+     "vr_support": {},
+     "steam_deck_compat_category": 2,
+     "steam_os_compat_category": 2,
+     "steam_frame_compat_category": 1,
+     "steam_machine_compat_category": 2
+    }
+   }
+  ]
+ }
+}

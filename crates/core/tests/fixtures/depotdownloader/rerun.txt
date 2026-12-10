@@ -1,0 +1,23 @@
+No username given. Using anonymous account with dedicated server subscription.
+Connecting to Steam3... Done!
+Logging anonymously into Steam3... Done!
+Using Steam3 suggested CellID: 79
+Got AppInfo for 1007
+Using app branch: 'public'.
+Got depot key for 1004 result: OK
+
+Processing depot 1004
+Already have manifest 7604377918839582995 for depot 1004.
+Manifest 7604377918839582995 (09/15/2026 18:29:04)
+Downloading depot 1004
+ 00.90% /games/steamapps/common/Steamworks SDK Redist/vstdlib_s.dll
+ 01.42% /games/steamapps/common/Steamworks SDK Redist/tier0_s.dll
+ 40.22% /games/steamapps/common/Steamworks SDK Redist/steamclient64.dll
+ 71.72% /games/steamapps/common/Steamworks SDK Redist/steamclient.dll
+ 72.44% /games/steamapps/common/Steamworks SDK Redist/vstdlib_s64.dll
+ 73.76% /games/steamapps/common/Steamworks SDK Redist/tier0_s64.dll
+ 80.79% /games/steamapps/common/Steamworks SDK Redist/steamwebrtc.dll
+100.00% /games/steamapps/common/Steamworks SDK Redist/steamwebrtc64.dll
+Depot 1004 - Downloaded 0 bytes (0 bytes uncompressed)
+Total downloaded: 0 bytes (0 bytes uncompressed) from 1 depots
+Disconnected from Steam

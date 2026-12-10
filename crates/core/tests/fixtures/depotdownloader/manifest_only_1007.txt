@@ -1,0 +1,14 @@
+No username given. Using anonymous account with dedicated server subscription.
+Connecting to Steam3... Done!
+Logging anonymously into Steam3... Done!
+Using Steam3 suggested CellID: 79
+Got AppInfo for 1007
+Using app branch: 'public'.
+Got depot key for 1004 result: OK
+
+Processing depot 1004
+Downloading depot 1004 manifest
+Got manifest request code for depot 1004 from app 1007, manifest 7604377918839582995, result: 0
+Manifest 7604377918839582995 (09/15/2026 18:29:04)
+Total downloaded: 0 bytes (0 bytes uncompressed) from 1 depots
+Disconnected from Steam
