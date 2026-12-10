@@ -55,3 +55,7 @@ If the GPU renderer gives you trouble, `ICED_BACKEND=tiny-skia` switches to soft
 ## Notes
 
 Most of the Steam endpoints this uses are public but undocumented, so things may break when Valve changes them. kettle isn't affiliated with Valve, and it doesn't do anything to get around DRM. Games that need the Steam client get launched through the Steam client.
+
+## License
+
+MIT, see [LICENSE](LICENSE).

@@ -64,6 +64,7 @@
               --set-default MALLOC_ARENA_MAX 2
           '';
           meta.mainProgram = "kettle";
+          meta.license = lib.licenses.mit;
         });
     in
     {
